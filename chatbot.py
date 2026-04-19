@@ -2,7 +2,7 @@ import streamlit as st
 from google import genai
 
 if "client" not in st.session_state:
-    st.session_state.client = genai.Client(api_key="AIzaSyA_wSdnuMohtVa4B-XG80PDrrZNgveLJ3M")
+    st.session_state.client = genai.Client(api_key="your_api_key")
 client = st.session_state.client
 
 with open("database.txt", "r") as f:
