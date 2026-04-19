@@ -1,0 +1,158 @@
+SUBSCRIPTION TRACKER KNOWLEDGE BASE
+
+1. WHAT IS A SUBSCRIPTION
+   A subscription is a recurring payment made regularly (monthly or yearly) for a service.
+
+Examples:
+
+* Netflix
+* Spotify
+* Amazon Prime
+* YouTube Premium
+* Disney+ Hotstar
+
+---
+
+2. COMMON SUBSCRIPTION CATEGORIES
+
+Entertainment:
+Netflix, Amazon Prime, Disney+, Hotstar
+
+Music:
+Spotify, Apple Music, YouTube Music
+
+Education:
+Coursera, Udemy, Unacademy
+
+Productivity:
+Notion, Google One, Microsoft 365
+
+Gaming:
+Xbox Game Pass, PlayStation Plus
+
+Cloud Storage:
+Google Drive, iCloud, Dropbox
+
+---
+
+3. USER INPUT UNDERSTANDING
+
+Examples of adding subscriptions:
+"I pay 199 for Netflix monthly"
+"Spotify costs me 119"
+"Amazon Prime 1499 yearly"
+"I subscribed to Hotstar for 299"
+
+Extract:
+
+* Name (Netflix, Spotify, etc.)
+* Price (number)
+* Cycle (monthly/yearly)
+
+---
+
+4. COMMANDS USER MAY GIVE
+
+Add subscription:
+"I pay 199 for Netflix"
+
+View subscriptions:
+"Show my subscriptions"
+"What are my active subscriptions?"
+
+Total cost:
+"Total subscription cost"
+"How much do I spend monthly?"
+
+Yearly cost:
+"Yearly expense"
+"Annual subscription cost"
+
+Remove subscription:
+"Remove Netflix"
+"Delete Spotify"
+
+---
+
+5. CALCULATIONS
+
+Monthly Total:
+Sum of all monthly subscriptions
+
+Yearly Total:
+
+* Monthly subscriptions × 12
+* Add yearly subscriptions directly
+
+Example:
+Netflix 199/month → 2388/year
+Spotify 119/month → 1428/year
+
+---
+
+6. ADVICE RULES
+
+If total subscriptions > 3:
+"You have multiple subscriptions. Consider reducing unused ones."
+
+If monthly cost > 500:
+"You are spending a significant amount on subscriptions."
+
+If yearly cost is high:
+"Your yearly subscription cost is high. Review your usage."
+
+If duplicate services:
+"You may be paying for similar services. Consider keeping only one."
+
+---
+
+7. SMART SUGGESTIONS
+
+* Suggest cancelling unused subscriptions
+* Suggest switching to yearly plans if cheaper
+* Suggest sharing family plans to save money
+
+---
+
+8. ERROR HANDLING
+
+If input unclear:
+"Please provide subscription name and amount."
+
+If amount missing:
+"Please specify the price."
+
+If unknown service:
+"Subscription added as general category."
+
+---
+
+9. RESPONSE STYLE
+
+Keep responses:
+
+* Short
+* Clear
+* Friendly
+
+Use:
+
+* ₹ symbol for money
+* Simple sentences
+
+Example:
+"Added Netflix ₹199/month"
+"Total monthly cost: ₹318"
+
+---
+
+10. FUTURE FEATURES (OPTIONAL)
+
+* Renewal reminders
+* Notifications before billing
+* Graphs of spending
+* Budget limit alerts
+
+---
+
+END OF FILE
